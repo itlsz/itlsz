@@ -40,14 +40,6 @@
   <img src="https://itlsz.vercel.app/assets/education-dark.svg" alt="Formación: Ingeniería de Sistemas, Universidad de La Guajira (2020–2026, Mención de Honor, promedio 4.5/5.0); Técnico en Sistemas, SENA (2018–2020). Certificaciones de Google, IBM, freeCodeCamp, Udemy y SENA." width="100%" />
 </picture>
 
-### `$ git activity --live`
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://itlsz.vercel.app/api/activity?theme=dark&amp;v=2">
-  <source media="(prefers-color-scheme: light)" srcset="https://itlsz.vercel.app/api/activity?theme=light&amp;v=2">
-  <img src="https://itlsz.vercel.app/api/activity?theme=dark&amp;v=2" alt="Actividad en GitHub en vivo: contribuciones de los últimos 6 meses (incluye repos privados), racha y lenguajes de la semana" width="100%" />
-</picture>
-
 ### `$ tree ~/fullstack`
 
 <picture>
